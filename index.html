@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MateFácil - Tutorías de Matemáticas</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container nav-container">
+            <div class="logo">
+                MateFácil
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#acerca">Acerca de Nosotros</a></li>
+                    <li><a href="#planes">Planes</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section id="inicio" class="hero" data-aos="fade-up">
+            <div class="hero-bg-accent"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="badge">Primaria y Secundaria</span>
+                    <h1>Haz que las<br>Matemáticas<br>tengan sentido.</h1>
+                    <p>Tutorías personalizadas, dinámicas y<br>efectivas para que tus hijos pierdan el miedo<br>a los
+                        números y alcancen su máximo<br>potencial.</p>
+                    <a href="#contacto" class="btn btn-primary">Agenda tu primera clase</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="acerca" class="about" data-aos="fade-up">
+            <div class="container">
+                <div class="section-title text-center">
+                    <h2>Acerca de <span class="highlight-line">Nosotros</span></h2>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <h3 class="about-heading">Transformamos la<br>frustración en<br>comprensión.</h3>
+                        <p>Sabemos que las matemáticas pueden ser un desafío. Nuestro objetivo es cambiar la perspectiva
+                            de los estudiantes, mostrando que con la guía adecuada, cualquiera puede entenderlas y
+                            disfrutarlas.</p>
+                        <p>Contamos con un equipo de educadores apasionados que adaptan su enseñanza al ritmo y estilo
+                            de aprendizaje de cada alumno.</p>
+                    </div>
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <div class="feature-icon"><i class="fa-solid fa-user-group"></i></div>
+                            <h3>Atención 1 a 1</h3>
+                            <p>Enfoque 100% personalizado para abordar debilidades específicas.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon"><i class="fa-solid fa-brain"></i></div>
+                            <h3>Metodología Activa</h3>
+                            <p>Aprender haciendo, no solo memorizando fórmulas.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon"><i class="fa-regular fa-calendar-check"></i></div>
+                            <h3>Horarios Flexibles</h3>
+                            <p>Nos adaptamos a tu rutina familiar y escolar.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon"><i class="fa-solid fa-arrow-trend-up"></i></div>
+                            <h3>Resultados Medibles</h3>
+                            <p>Seguimiento del progreso del estudiante.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PLANS SECTION -->
+        <section id="planes" class="plans" data-aos="fade-up">
+            <div class="container">
+                <div class="plans-header">
+                    <h2>Planes de Tutoría</h2>
+                    <p>Elige el plan que mejor se adapte a las necesidades de tu hijo.<br>Todos incluyen evaluación
+                        inicial.</p>
+                </div>
+
+                <div class="plans-grid">
+                    <!-- PLAN 1 -->
+                    <div class="plan-card plan-1">
+                        <div class="plan-blob"></div>
+                        <div class="plan-icon"><i class="fa-solid fa-shapes"></i></div>
+                        <h3 class="plan-title">Primaria</h3>
+                        <p class="plan-desc">Bases sólidas mediante juegos y material didáctico.</p>
+                        <div class="plan-price">C$300 <span>/ hora</span></div>
+                        <ul class="plan-features">
+                            <li><i class="fa-solid fa-check"></i> 2 clases por semana</li>
+                            <li><i class="fa-solid fa-check"></i> Material incluido</li>
+                            <li><i class="fa-solid fa-check"></i> Reporte mensual a padres</li>
+                            <li><i class="fa-solid fa-check"></i> Apoyo en tareas</li>
+                        </ul>
+                        <button class="plan-btn" onclick="seleccionarNivel('Primaria')">Me interesa</button>
+                    </div>
+
+                    <!-- PLAN 2 -->
+                    <div class="plan-card plan-2">
+                        <div class="plan-blob"></div>
+                        <div class="plan-icon"><i class="fa-solid fa-square-root-variable"></i></div>
+                        <h3 class="plan-title">Secundaria</h3>
+                        <p class="plan-desc">Álgebra, geometría y resolución de problemas complejos.</p>
+                        <div class="plan-price">C$350 <span>/ hora</span></div>
+                        <ul class="plan-features">
+                            <li><i class="fa-solid fa-check"></i> 2 clases por semana</li>
+                            <li><i class="fa-solid fa-check"></i> Preparación para exámenes</li>
+                            <li><i class="fa-solid fa-check"></i> Técnicas de estudio</li>
+                            <li><i class="fa-solid fa-check"></i> Resolución de dudas vía WhatsApp</li>
+                        </ul>
+                        <button class="plan-btn" onclick="seleccionarNivel('Secundaria')">Me interesa</button>
+                    </div>
+
+                    <!-- PLAN 3 -->
+                    <div class="plan-card plan-3">
+                        <div class="plan-blob"></div>
+                        <div class="plan-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <h3 class="plan-title">Universitario</h3>
+                        <p class="plan-desc">Preparación focalizada para exámenes de admisión o recuperación.</p>
+                        <div class="plan-price">C$450 <span>/ hora</span></div>
+                        <ul class="plan-features">
+                            <li><i class="fa-solid fa-check"></i> Clases diarias (lun-vie)</li>
+                            <li><i class="fa-solid fa-check"></i> Simulacros de examen</li>
+                            <li><i class="fa-solid fa-check"></i> Material intensivo</li>
+                            <li><i class="fa-solid fa-check"></i> Garantía de aprendizaje</li>
+                        </ul>
+                        <button class="plan-btn" onclick="seleccionarNivel('Universitario')">Me interesa</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contacto" class="contact" data-aos="fade-up">
+            <div class="container contact-container">
+                <div class="contact-info">
+                    <h2>¿Listo<br>para ver el<br>cambio?</h2>
+                    <p class="lead">Contáctanos hoy mismo y agenda<br>una clase de evaluación <br>para descubrir
+                        cómo podemos<br>ayudar.</p>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-item-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="contact-item-text">
+                                <h4>Llámanos o WhatsApp</h4>
+                                <p><a href="whatsapp://+50582815617">+505 (8281-5617)</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-item-icon"><i class="fa-regular fa-envelope"></i></div>
+                            <div class="contact-item-text">
+                                <h4>Correo electrónico</h4>
+                                <p><a href="mailto:profe.miriam@gmail.com">profe.miriam@gmail.com</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-item-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="contact-item-text">
+                                <h4>Ubicación</h4>
+                                <p>Clases virtuales en toda la<br>región</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper" data-aos="fade-up">
+                    <form class="contact-form" action="https://formsubmit.co/profe.miriam@gmail.com" method="POST">
+                        <h3>Empieza Ahora</h3>
+
+                        <!-- Configuraciones ocultas de envío -->
+                        <input type="hidden" name="_subject" value="Nueva solicitud de clase de Tutoría - MateFácil">
+                        <input type="hidden" name="_captcha" value="false">
+
+                        <div class="form-group">
+                            <label for="nombre">Nombre del representante</label>
+                            <input type="text" id="nombre" name="Nombre" class="form-control"
+                                placeholder="Ej. María Pérez" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="grado">Grado del estudiante</label>
+                            <input type="text" id="grado" name="Grado" class="form-control" placeholder="Primaria"
+                                value="Primaria" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="whatsapp">Número de WhatsApp</label>
+                            <input type="tel" id="whatsapp" name="WhatsApp" class="form-control"
+                                placeholder="Ej. 8888-8888" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="direccion">Dirección o ubicación</label>
+                            <input type="text" id="direccion" name="Dirección" class="form-control"
+                                placeholder="Ej. Barrio Central, Casa #123" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="hora">Preferencia de horario</label>
+                            <input type="time" id="hora" name="Hora" class="form-control" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Solicitar Clase </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>© 2026 Tutorías de Matemáticas. Todos los derechos reservados.</p>
+            <div class="social-links">
+
+            </div>
+        </div>
+    </footer>
+
+    <!-- AOS Script -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+    <!-- Tu script personalizado (si lo hay) -->
+    <!-- <script src="script.js"></script> -->
+    <script>
+        function seleccionarNivel(nivel) {
+            document.getElementById('grado').value = nivel;
+            location.href = '#contacto';
+        }
+    </script>
+</body>
+
+</html>
